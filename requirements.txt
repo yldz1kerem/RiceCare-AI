@@ -1,0 +1,4 @@
+pywebview
+tensorflow
+numpy
+Pillow
